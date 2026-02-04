@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles/chance_encounter.css">
+  <title>Chance Encounter</title>
+</head>
+<body>
+  
+  <div id="game-frame">
+
+    <div id="game-window">
+      <img id="game-image" src="" alt="The display of the game">
+    </div>
+
+    <p id="player-stats">Player Stats $000 ATK000 DEF000 HP000</p>
+    
+    <div id="game-output">
+      <textarea name="message-queue" id="message-queue" cols="40" rows="8" readonly></textarea>
+    </div>
+    
+    <div id="controls">
+      <button type="button" id="new-game">New Game</button>
+      <button type="button" id="next-room">Next Room</button>
+      <button type="button" id="action1">Action1</button>
+      <button type="button" id="action2">Action2</button>
+    </div>
+
+  </div>
+
+
+  <script src="scripts/chance_encounter.js"></script>
+</body>
+</html>

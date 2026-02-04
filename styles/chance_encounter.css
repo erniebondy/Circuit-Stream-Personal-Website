@@ -1,0 +1,30 @@
+#game-frame {
+  display: grid;
+  /* grid-template-columns: 300px; */
+  /*grid-template-rows: auto 400px;*/
+}
+
+#player-stats {
+  grid-row-start: 2;
+  grid-column-start: 1;
+}
+
+#game-window {
+  grid-row-start: 1;
+  grid-column-start: 1;
+}
+
+#game-output {
+  grid-row-start: 3;
+  grid-column-start: 1;
+  /* height: 300px; */
+}
+
+#controls {
+  grid-row-start: 4;
+  grid-column-start: 1;
+}
+
+#message-queue {
+  resize: none;
+}

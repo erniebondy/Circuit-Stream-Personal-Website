@@ -1,0 +1,198 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+/* Add to classes to visually see element */
+.debug {
+  border: 1px solid red;
+}
+
+body {
+  font-family: "Inter", Arial, Helvetica, sans-serif;
+  line-height: 1.2em;
+  display: flex;
+  background-color: gray;
+  background-image: linear-gradient(45deg, gray, darkgray);
+  justify-content: center;
+}
+
+h1 {
+  font-size: larger;
+  margin: 4px;
+  font-weight: bold;
+  color: darkslategray;
+}
+
+h2 {
+  font-size: large;
+}
+
+select, button {
+  padding: 4px;
+}
+
+button {
+  padding-right: 6px;
+  padding-left:  6px;
+  border: 1px solid gray;
+  border-radius: 0;
+}
+
+button:hover {
+  transition: 400ms;
+  background-color: gainsboro;
+}
+
+button:active {
+  transition: 0ms;
+  background-color: whitesmoke;
+}
+
+header {
+  display: grid;
+  grid-template-columns: 80% 20%;
+  grid-template-rows: 100%;
+}
+
+#header-img {
+  display: flex;
+  justify-self: center;
+}
+
+#header-left {
+  grid-column-start: 1;
+  display: inline-block;
+}
+
+#header-right {
+  grid-column-start: 2;
+  display: inline-block;
+}
+
+/* Main 'content' container */
+#content {
+  background-color: whitesmoke;
+  width: 100%;
+  max-width: 60%;
+  min-width: 320px;
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.6); /* A subtle shadow with reduced alpha */
+  padding: 2em;
+}
+
+nav {
+  width: 100%;
+  max-width: 60%;
+  text-decoration: none;
+  display: flex;
+  justify-self: center;
+  justify-content: space-around;
+  justify-items: center;
+  align-items: center;
+}
+
+#header nav {
+  margin: 16px 0;
+}
+
+nav a {
+  font-weight: bold;
+  color: slategray;
+  text-decoration: none;
+  text-align: center;
+  padding: 4px 4%;
+  border-bottom: 1px solid transparent;
+}
+
+nav a:hover {
+  color: lightgray;
+  transition: 800ms text-shadow ease-in;
+  text-shadow: 0 0 4px black;
+  border-bottom: 1px solid gainsboro;
+}
+
+section {
+  margin: 16px 0;
+}
+
+section p {
+  padding: 4px;
+  text-align: justify;
+}
+
+.section-sub {
+  margin: 8px 0;
+  display: grid;
+  align-items: center;
+  justify-content: left;
+}
+
+.section-link {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.section-link a {
+  text-decoration: none;
+  color: lightgray;
+  font-style: italic;
+  font-size: smaller;
+}
+
+.section-link a:hover {
+  color: slategray;
+}
+
+.section-sub blockquote {
+  max-width: 80%;
+  padding: 8px;
+  margin: 8px 0;
+  box-shadow: 0 0 10px lightgray;
+}
+
+.section-sub blockquote p {
+  max-width: none;
+}
+
+.section-img {
+  width: 100%;
+  max-width: 220px;
+  min-width: 50px;
+  grid-column-start: 1;
+  display: flex;
+  align-self: center;
+}
+
+.section-description {
+  grid-column-start: 2;
+  text-align: justify;
+  margin-left: 8px;
+}
+
+.section-description p {
+  max-width: 80%;
+}
+
+.section-description h2 {
+  padding: 4px;
+  margin: 0;
+  border-bottom: 1px solid darkslategray;
+  width: 50%;
+  min-width: 200px;
+}
+
+.section-description hr {
+  display: inline-block;
+  width: 50%;
+  min-width: 200px;
+  margin: 2px;
+}
+
+#simple-game {
+  grid-column-start: 2;
+  padding: 8px;
+  background-color: lightgray;
+}
+
+.section-footnote {
+  margin: 8px 0;
+  font-style: italic;
+  font-size: smaller;
+}

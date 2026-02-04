@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles/reset.css">
+  <link rel="stylesheet" href="styles/style.css">
+  <link rel="stylesheet" href="styles/weather_report.css">
+  <title>Weather Report</title>
+</head>
+<body>
+  
+  <div id="content">
+
+    <div id="weather-header">
+        <h1>Weather Report</h1>
+    </div>
+    <hr>
+    <div id="controls">
+      <form action="">
+        <!-- <label for="">City</label> -->
+        <input id="city" type="text" name="" id="" placeholder="Enter city name">
+        <input id="submit" type="button" value="Submit">
+      </form>
+    </div>
+
+    <div id="container">
+      
+      <div id="icon">
+        <img id="icon-output" src="images/weather_placeholder.jpg" alt="default weather icon" width="128">
+      </div>
+
+      <div id="container-details">
+        <div id="temp"> <!-- alt+0176 -->
+          <p id="temp-output">16°C/58°F</p>
+          <i><small id="condition-output">condition</small></i>
+        </div>
+
+        <div id="details">
+          <p id="feelslike-output">feels like: 16°C/58°F</p>
+          <p id="cloud-coverage-output">cloud coverage: 45%</p>
+          <p id="wind-output">wind: NE 5km/15mph</p>
+          <p id="location-output">location: Surrey, British Columbia</p>
+        </div>
+        
+      </div> <!-- container-details -->
+    </div> <!-- container -->
+
+  </div> <!-- content -->
+
+  <script src="scripts/weather_report.js"></script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+#weather-header {
+  padding-bottom: 4px;
+}
+
+#container {
+  padding-top: 4px;
+  display: grid;
+  grid-template-columns: max-content;
+}
+
+#container-details {
+  grid-row: 1;
+  grid-column: 2;
+  display: grid;
+}
+
+#controls {
+  grid-row: 1;
+  grid-column: 1;
+}
+
+#icon {
+  grid-row: 1;
+  grid-column: 1;
+  display: flex;
+  justify-content: start;
+  align-items: center;
+}
+
+#temp {
+  grid-row: 1;
+  grid-column: 1;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+#details {
+  grid-row: 2;
+  grid-column: 1;
+  padding: 4px 8px;
+}
+
+#details p {
+  padding: 4px 0;
+}
+
+#temp p {
+  font-size: x-large;
+  padding: 4px 0;
+}

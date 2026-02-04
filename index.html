@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="styles/reset.css">
+  <link rel="stylesheet" href="styles/style.css">
+  
+  <title>My Portfolio</title>
+</head>
+
+<body>
+  
+  <div id="content">
+    
+    <div id="header">
+      
+      <img id="header-img" src="images/profile.jpg" width="220" alt="Profile picture of Ernest Bondy">
+      
+      <nav>
+        <a href="#section-bio">Bio</a>
+        <a href="#section-apps">Apps</a>
+        <a href="#section-games">Games</a>
+        <a href="#section-misc">Misc</a>
+      </nav>
+
+    </div>
+
+    <main>
+      
+      <section id="section-bio">
+        <h1>Bio</h1>
+        <hr>
+        <p>
+          My name is Ernest Bondy and I have been programming since highschool.
+          I have always been fascinated how computers and programs work, and I have been enjoy video games for a <i>very</i> long time.
+          My passion lies in creating systems and automation, with a healthy interenst in creating games. 
+          Listening to positive feedback about how your programs are used brings fulfillment in what I do. I take constructive criticism to heart and always try to impove.
+          I am always learning, keeping up-to-date and adding new skills to my skillset!
+        </p>
+      </section>
+
+      <section id="section-apps">
+        <h1>Apps</h1>
+        <hr>
+
+        <section class="section-sub">
+          <img src="images/excel_scheduler.jpg" alt="" class="section-img">
+          <div class="section-description">
+            <h2>MS Excel Scheduler</h2>
+            <p>
+              This project is currently in development. A scheduler to manage a team tasks and schedule created in a cohesive Excel-VBA form.
+            </p>
+            <p class="section-footnote">
+              Microsoft Excel & VBA
+            </p>
+          </div>
+        </section>
+
+        <section class="section-sub">
+          <img src="images/weather_app.jpg" alt="" class="section-img">
+          <div class="section-description">
+            <h2>Weather API</h2>
+            <p>
+              Type in your city of choice and view the weather details. A simple example using the weather API.
+            </p>
+            <a class="section-link" href="weather_report.html">Click here</a>
+            <p class="section-footnote">
+              HTML & JavaScript
+            </p>
+          </div>
+        </section>
+
+      </section> <!-- section-apps -->
+
+      <section id="section-games">
+        <h1>Games</h1>
+        <hr>
+
+        <section class="section-sub">
+          <img src="images/chance_encounter.jpg" alt="" class="section-img">
+          <div class="section-description">
+            <h2>Chance Encounter</h2>
+            <p>
+              Use the buttons to progress through random encounters. Fight monsters and collect money for points! See how much you can collect before your ultimate demise!
+            </p>
+            <a class="section-link" href="chance_encounter.html">Play Now</a>
+            <p class="section-footnote">
+              HTML & JavaScript
+            </p>
+          </div>
+        </section>
+
+        <section class="section-sub">
+          <img src="images/snake.jpg" alt="" class="section-img">
+          <div class="section-description">
+            <h2>Snake</h2>
+            <p>
+              Use the arrows keys to move the snake around. Collect the food (red squares) to grow, and be sure not to run into yourself!
+            </p>
+            <p class="section-footnote">
+              HTML & JavaScript
+            </p>
+          </div>
+        </section>
+
+        <section class="section-sub">
+          <img src="images/battleship_console.jpg" alt="" class="section-img">
+          <div class="section-description">
+            <h2>Battleship++</h2>
+            <p>
+              The player starts by placing their pieces using the input prompt. The player plays against the CPU in the classic Battleship game.
+            </p>
+            <p class="section-footnote">
+              C++ & Windows console
+            </p>
+          </div>
+        </section>
+
+        <section class="section-sub">
+          <img class="section-img" src="images/rock_paper_scissors.jpg" alt="Ro, Sham, Bo or Rock, Paper, Scissors">
+          <div class="section-description">
+            <h2>Rock, Paper, Scissors</h2>
+            <p>
+              A simple game made in the web browser!
+            </p>
+            <p class="section-footnote">
+              HTML & JavaScript
+            </p>
+            <div id="simple-game">
+              
+              <label for="user-choice">Choice:</label>
+              <select name="" id="user-choice">
+                <option value="rock">Rock</option>
+                <option value="scissors">Scissors</option>
+                <option value="paper">Paper</option>
+              </select>
+              
+              <button id="user-submit" type="button">Choose</button>
+              
+              <span id="game-result">Click 'Choose' to play!</span>
+              <span id="game-score"></span>
+            </div>  
+          </div>
+        </section>
+
+      </section> <!-- section-games -->
+
+      <section id="section-misc">
+        <h1>Misc</h1>
+        <hr>
+
+        <section class="section-sub">
+          <img src="images/langton_loops.jpg" alt="" class="section-img">
+          <div class="section-description">
+            <h2>Langton's loops</h2>
+            <p>
+              Just sit back and watch the loops do thier work. This in another cellular automata.
+            </p>
+            <blockquote>
+              <p>
+                Langton's loops are a particular "species" of artificial life in a cellular automaton created in 1984 by Christopher Langton. They consist of a loop of cells containing genetic information, which flows continuously around the loop and out along an "arm" (or pseudopod), which will become the daughter loop. The "genes" instruct it to make three left turns, completing the loop, which then disconnects from its parent.
+              </p>
+              <div class="section-link">
+                <a href="https://en.wikipedia.org/wiki/Langton%27s_loops">- Wikipedia</a>
+              </div>
+            </blockquote>
+            <p class="section-footnote">
+              HTML & JavaScript
+            </p>
+          </div>
+        </section>
+
+        <section class="section-sub">
+          <img src="images/conway_game_of_life.jpg" alt="" class="section-img">
+          <div class="section-description">
+            <h2>Conway's Game of Life</h2>
+            <p>
+              Click the 'New Board' button to get started. Step through each generation with the 'Next Gen' button, or simply let it automate by clicking 'Play'!
+            </p>
+            <blockquote>
+              <p>
+                The Game of Life, also known as Conway's Game of Life or simply Life, is a cellular automaton devised by the British mathematician John Horton Conway in 1970.It is a zero-player game, meaning that its evolution is determined by its initial state, requiring no further input. One interacts with the Game of Life by creating an initial configuration and observing how it evolves. It is Turing complete and can simulate a universal constructor or any other Turing machine.
+              </p>
+              <div class="section-link">
+                <a href="https://en.wikipedia.org/wiki/Conway%27s_Game_of_Life">- Wikipedia</a>
+              </div>
+            </blockquote>
+            <p class="section-footnote">
+              HTML & JavaScript
+            </p>
+          </div>
+        </section>
+
+        <section class="section-sub">
+          <img class="section-img" src="images/wire_world.jpg" alt="">
+          <div class="section-description">
+            <h2>Wire World</h2>
+              <p>
+                Click on each cell to create a 'wire'. Connect the 'wires' to create interesting effects!
+              </p>
+              <blockquote>
+                <p>
+                  Wireworld, alternatively WireWorld, is a cellular automaton first proposed by Brian Silverman in 1987, as part of his program Phantom Fish Tank. It subsequently became more widely known as a result of an article in the "Computer Recreations" column of Scientific American. Wireworld is particularly suited to simulating transistors, and is Turing-complete.
+                </p>
+                <div class="section-link">
+                  <a href="https://en.wikipedia.org/wiki/Wireworld">- Wikipedia</a>
+                </div>
+              </blockquote>
+            <p class="section-footnote">
+              HTML & JavaScript
+            </p>
+          </div>
+        </section>
+
+      </section> <!-- section-misc -->
+
+    </main>
+    <hr>
+
+    <footer>
+      <nav>
+        <a href="https://www.github.com/erniebondy">GitHub</a>
+        <a href="https://www.linkedin.com/in/ernest-william-bondy">LinkedIn</a>
+        <a href="#">Back to Top</a>
+      </nav>
+    </footer>
+  
+  </div> <!-- content -->
+
+  <script src="scripts/index.js"></script>
+
+</body>
+</html>
